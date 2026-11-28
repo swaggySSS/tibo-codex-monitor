@@ -2021,11 +2021,6 @@
     }
   },
   "accepted": {
-    "2115851621137784832:b448c46c65ca84d49ac5afc6": {
-      "at": "2026-10-29T17:15:25Z",
-      "receipt": "090f9a52146046d89bfa6c18dc65cba1",
-      "status": "accepted_not_delivery_verified"
-    },
     "2116256600436641887:a8c24fb869a57d72939578de": {
       "at": "2026-10-30T20:00:36Z",
       "receipt": "dea215a2be544ea19142ca70af993b5d",
