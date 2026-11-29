@@ -3,18 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2116256600436641887": {
-      "fingerprint": "c7d5866627422aaec6c40131",
-      "post": {
-        "id": "2116256600436641887",
-        "text": "Better announce 28 days of reset",
-        "at": "2026-10-30T19:51:06Z",
-        "url": "https://x.com/thsottiaux/status/2116256600436641887",
-        "parents": [
-          "2116220869479428500"
-        ]
-      }
-    },
     "2116346061317140873": {
       "fingerprint": "e74457efa00ee3d0ddc6ccb9",
       "post": {
@@ -1959,11 +1947,6 @@
     }
   },
   "accepted": {
-    "2116256600436641887:a8c24fb869a57d72939578de": {
-      "at": "2026-10-30T20:00:36Z",
-      "receipt": "dea215a2be544ea19142ca70af993b5d",
-      "status": "accepted_not_delivery_verified"
-    },
     "2116405414921384099:977c6ae61f62b473f4dbae9c": {
       "at": "2026-10-31T05:45:23Z",
       "receipt": "c40fd207b02443d998c4a0c8f3ec526e",
