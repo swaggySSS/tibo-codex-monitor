@@ -2016,28 +2016,14 @@
       "at": "2026-11-26T07:30:38Z",
       "receipt": "0cdcaa649da443fdabaa557ed519a402",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2127647342405054646:312a51117b921d7d615e319a": {
-      "type": "post",
-      "at": "2026-12-01T06:13:50Z",
-      "post": {
-        "id": "2127647342405054646",
-        "text": "Global reset tomorrow around 4pm PST. We're so back",
-        "at": "2026-12-01T06:13:50Z",
-        "url": "https://x.com/thsottiaux/status/2127647342405054646",
-        "parents": []
-      },
-      "signal": {
-        "stages": [
-          "timing"
-        ],
-        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
-        "timing": "原文 4pm PST → 2026-12-02 08:00:00 北京时间（UTC+8）；按原文 PST（UTC-08:00）；tomorrow 按发帖时原文时区的日期解释"
-      }
+      "at": "2026-12-01T06:30:33Z",
+      "receipt": "0a252a326087439888ddfc2950e51a6e",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
