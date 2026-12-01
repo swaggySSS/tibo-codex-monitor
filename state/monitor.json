@@ -1934,6 +1934,46 @@
         "url": "https://x.com/thsottiaux/status/2127632122823549130",
         "parents": []
       }
+    },
+    "2127647342405054646": {
+      "fingerprint": "27d32c4efc5401ab983386e4",
+      "post": {
+        "id": "2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "at": "2026-12-01T06:13:50Z",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "parents": []
+      }
+    },
+    "2127649228642279840": {
+      "fingerprint": "3a64caf64e38de79228bf1cc",
+      "post": {
+        "id": "2127649228642279840",
+        "text": "@MrTacticalX Nice thumb you've got there",
+        "at": "2026-12-01T06:21:20Z",
+        "url": "https://x.com/thsottiaux/status/2127649228642279840",
+        "parents": []
+      }
+    },
+    "2127649353124954552": {
+      "fingerprint": "7c660663e80bdab080913d2f",
+      "post": {
+        "id": "2127649353124954552",
+        "text": "@Voelori Plenty of time",
+        "at": "2026-12-01T06:21:50Z",
+        "url": "https://x.com/thsottiaux/status/2127649353124954552",
+        "parents": []
+      }
+    },
+    "2127649979397525698": {
+      "fingerprint": "7d90f262e14413efa0b3dbb3",
+      "post": {
+        "id": "2127649979397525698",
+        "text": "@local0ptimist Are you sure one of the TPUs isn't failing you right now. Better check",
+        "at": "2026-12-01T06:24:19Z",
+        "url": "https://x.com/thsottiaux/status/2127649979397525698",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -1978,7 +2018,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2127647342405054646:312a51117b921d7d615e319a": {
+      "type": "post",
+      "at": "2026-12-01T06:13:50Z",
+      "post": {
+        "id": "2127647342405054646",
+        "text": "Global reset tomorrow around 4pm PST. We're so back",
+        "at": "2026-12-01T06:13:50Z",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 4pm PST → 2026-12-02 08:00:00 北京时间（UTC+8）；按原文 PST（UTC-08:00）；tomorrow 按发帖时原文时区的日期解释"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
