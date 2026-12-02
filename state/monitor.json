@@ -1912,6 +1912,26 @@
         "url": "https://x.com/thsottiaux/status/2127981425240797284",
         "parents": []
       }
+    },
+    "2127987172976529572": {
+      "fingerprint": "88e69576a82980514a6c6f8b",
+      "post": {
+        "id": "2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+        "at": "2026-12-02T04:44:12Z",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "parents": []
+      }
+    },
+    "2127989535388917983": {
+      "fingerprint": "323828c00bb2cc0704bcc04f",
+      "post": {
+        "id": "2127989535388917983",
+        "text": "@OfficialLoganK Would be funny",
+        "at": "2026-12-02T04:53:36Z",
+        "url": "https://x.com/thsottiaux/status/2127989535388917983",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -1956,7 +1976,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2127987172976529572:919b8d3680bf98f3ae3707a5": {
+      "type": "post",
+      "at": "2026-12-02T04:44:12Z",
+      "post": {
+        "id": "2127987172976529572",
+        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+        "at": "2026-12-02T04:44:12Z",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 EOD → 北京时间（UTC+8）：无法唯一确定（EOD 的结束边界未明确，不推算精确时刻）；保留原文，不把预计时间过去当成重置完成。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
