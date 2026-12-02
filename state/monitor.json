@@ -1974,28 +1974,14 @@
       "at": "2026-12-01T06:30:33Z",
       "receipt": "0a252a326087439888ddfc2950e51a6e",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2127987172976529572:919b8d3680bf98f3ae3707a5": {
-      "type": "post",
-      "at": "2026-12-02T04:44:12Z",
-      "post": {
-        "id": "2127987172976529572",
-        "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
-        "at": "2026-12-02T04:44:12Z",
-        "url": "https://x.com/thsottiaux/status/2127987172976529572",
-        "parents": []
-      },
-      "signal": {
-        "stages": [
-          "timing"
-        ],
-        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
-        "timing": "原文 EOD → 北京时间（UTC+8）：无法唯一确定（EOD 的结束边界未明确，不推算精确时刻）；保留原文，不把预计时间过去当成重置完成。"
-      }
+      "at": "2026-12-02T05:00:40Z",
+      "receipt": "32f2ed6c25d34239b199d768317fe856",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
