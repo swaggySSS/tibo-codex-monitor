@@ -1920,6 +1920,18 @@
         "url": "https://x.com/thsottiaux/status/2128180097371021400",
         "parents": []
       }
+    },
+    "2128186557094097294": {
+      "fingerprint": "e3b0c44298fc1c149afbf4c8",
+      "post": {
+        "id": "2128186557094097294",
+        "text": "👀",
+        "at": "2026-12-02T17:56:29Z",
+        "url": "https://x.com/thsottiaux/status/2128186557094097294",
+        "parents": [
+          "2128168566075662751"
+        ]
+      }
     }
   },
   "accepted": {
