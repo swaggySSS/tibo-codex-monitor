@@ -1971,28 +1971,14 @@
       "at": "2026-12-02T05:00:40Z",
       "receipt": "32f2ed6c25d34239b199d768317fe856",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2128395632465576043:ae64d08363e81c07de1c557a": {
-      "type": "post",
-      "at": "2026-12-03T07:47:17Z",
-      "post": {
-        "id": "2128395632465576043",
-        "text": "My dot just confirmed that the reset is done",
-        "at": "2026-12-03T07:47:17Z",
-        "url": "https://x.com/thsottiaux/status/2128395632465576043",
-        "parents": []
-      },
-      "signal": {
-        "stages": [
-          "confirmed"
-        ],
-        "summary": "公开收录的 Tibo 原文包含重置完成表述；个人账户是否到账仍以客户端显示为准。",
-        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
-      }
+      "at": "2026-12-03T08:00:42Z",
+      "receipt": "af355b6859c04b25b8da26655d6ef674",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
