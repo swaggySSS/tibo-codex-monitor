@@ -1914,6 +1914,16 @@
         "url": "https://x.com/thsottiaux/status/2128319517700841793",
         "parents": []
       }
+    },
+    "2128395632465576043": {
+      "fingerprint": "cc76d02d4369c37d81961f14",
+      "post": {
+        "id": "2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "at": "2026-12-03T07:47:17Z",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -1963,7 +1973,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2128395632465576043:ae64d08363e81c07de1c557a": {
+      "type": "post",
+      "at": "2026-12-03T07:47:17Z",
+      "post": {
+        "id": "2128395632465576043",
+        "text": "My dot just confirmed that the reset is done",
+        "at": "2026-12-03T07:47:17Z",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "confirmed"
+        ],
+        "summary": "公开收录的 Tibo 原文包含重置完成表述；个人账户是否到账仍以客户端显示为准。",
+        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
