@@ -3,46 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2118252192536973501": {
-      "fingerprint": "4c5424f84fbdfb4815aaa866",
-      "post": {
-        "id": "2118252192536973501",
-        "text": "@helloitsaustin @OpenAI Welcome sir",
-        "at": "2026-11-05T08:00:52Z",
-        "url": "https://x.com/thsottiaux/status/2118252192536973501",
-        "parents": []
-      }
-    },
-    "2118253609272177047": {
-      "fingerprint": "96d3fd4f035606d0cd49977d",
-      "post": {
-        "id": "2118253609272177047",
-        "text": "@JamesMalsawm 50X",
-        "at": "2026-11-05T08:06:30Z",
-        "url": "https://x.com/thsottiaux/status/2118253609272177047",
-        "parents": []
-      }
-    },
-    "2118254289894445278": {
-      "fingerprint": "a94962523e7e2732d7076709",
-      "post": {
-        "id": "2118254289894445278",
-        "text": "@fudgeposting Might be",
-        "at": "2026-11-05T08:09:12Z",
-        "url": "https://x.com/thsottiaux/status/2118254289894445278",
-        "parents": []
-      }
-    },
-    "2118255144836161582": {
-      "fingerprint": "f1a530e6106e1977bc92d96f",
-      "post": {
-        "id": "2118255144836161582",
-        "text": "@theo @thdxr Congrats I guess",
-        "at": "2026-11-05T08:12:36Z",
-        "url": "https://x.com/thsottiaux/status/2118255144836161582",
-        "parents": []
-      }
-    },
     "2118376946652557613": {
       "fingerprint": "3d3bca4601096c1574ff3e19",
       "post": {
@@ -1710,6 +1670,16 @@
         "text": "@ajambrosino @pwnies @ajambrosino Could you send this to your dot so that it can send it to you to read",
         "at": "2026-12-04T07:01:12Z",
         "url": "https://x.com/thsottiaux/status/2128746424276001085",
+        "parents": []
+      }
+    },
+    "2129126998606024901": {
+      "fingerprint": "56a4030a5d02ee492c9fed5e",
+      "post": {
+        "id": "2129126998606024901",
+        "text": "@_aidan_clark_ Perplexing",
+        "at": "2026-12-05T08:13:28Z",
+        "url": "https://x.com/thsottiaux/status/2129126998606024901",
         "parents": []
       }
     }
