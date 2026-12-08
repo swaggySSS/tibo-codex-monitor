@@ -3,48 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2119305294291612140": {
-      "fingerprint": "e50d041eb663f64d8f0b410d",
-      "post": {
-        "id": "2119305294291612140",
-        "text": "Would a Pro 50 make sense? Wdyt? https://t.co/WZi6KGXFc9",
-        "at": "2026-11-08T05:45:31Z",
-        "url": "https://x.com/thsottiaux/status/2119305294291612140",
-        "parents": []
-      }
-    },
-    "2119305379100450928": {
-      "fingerprint": "93cc5e5821f43964c7638680",
-      "post": {
-        "id": "2119305379100450928",
-        "text": "@JamesMalsawm They already did, come over",
-        "at": "2026-11-08T05:45:51Z",
-        "url": "https://x.com/thsottiaux/status/2119305379100450928",
-        "parents": []
-      }
-    },
-    "2119308687676432672": {
-      "fingerprint": "153d9c9fbdc6980ee480fc99",
-      "post": {
-        "id": "2119308687676432672",
-        "text": "We hesitated to embed https://t.co/TnRNoyTR5X into the codex app to make sense of the resets, but decided against it.",
-        "at": "2026-11-08T05:59:00Z",
-        "url": "https://x.com/thsottiaux/status/2119308687676432672",
-        "parents": [
-          "2119185994326905218"
-        ]
-      }
-    },
-    "2119309070658318698": {
-      "fingerprint": "c77795617fc2d41d74e6fac9",
-      "post": {
-        "id": "2119309070658318698",
-        "text": "@alexmichael @claudeai @bot @Meta @OpenAI Alfred plays to win",
-        "at": "2026-11-08T06:00:31Z",
-        "url": "https://x.com/thsottiaux/status/2119309070658318698",
-        "parents": []
-      }
-    },
     "2119528988033073501": {
       "fingerprint": "e7709464998ae1d708e5817f",
       "post": {
