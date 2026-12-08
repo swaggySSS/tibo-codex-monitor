@@ -1244,6 +1244,26 @@
         "url": "https://x.com/thsottiaux/status/2129481549313970616",
         "parents": []
       }
+    },
+    "2130208982250008624": {
+      "fingerprint": "635386e1bc1bf42703740b57",
+      "post": {
+        "id": "2130208982250008624",
+        "text": "@rezoundous No comment",
+        "at": "2026-12-08T07:52:53Z",
+        "url": "https://x.com/thsottiaux/status/2130208982250008624",
+        "parents": []
+      }
+    },
+    "2130209164953841732": {
+      "fingerprint": "bd6225ecfa47955ff091be6b",
+      "post": {
+        "id": "2130209164953841732",
+        "text": "Someone said \"big\" on slack, and I agree",
+        "at": "2026-12-08T07:53:36Z",
+        "url": "https://x.com/thsottiaux/status/2130209164953841732",
+        "parents": []
+      }
     }
   },
   "accepted": {
