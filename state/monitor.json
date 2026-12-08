@@ -1247,11 +1247,6 @@
     }
   },
   "accepted": {
-    "2119308687676432672:7de7f518323ee7b219f5ba35": {
-      "at": "2026-11-08T06:15:23Z",
-      "receipt": "4a5da25ac5fa4fb78a6654245f4b9a83",
-      "status": "accepted_not_delivery_verified"
-    },
     "2120410006273380750:f1210c5e29fcfdedfbc0f5c4": {
       "at": "2026-11-11T07:00:40Z",
       "receipt": "fee0891d39da41c6adcc09ee8d140b6e",
