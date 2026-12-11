@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2120621485442339277": {
-      "fingerprint": "53b9c22496c6bee73a65f587",
-      "post": {
-        "id": "2120621485442339277",
-        "text": "@charlierguo Hi 👋 Buzz Buzz",
-        "at": "2026-11-11T20:55:36Z",
-        "url": "https://x.com/thsottiaux/status/2120621485442339277",
-        "parents": []
-      }
-    },
     "2120999993079451919": {
       "fingerprint": "c2c5fd975b114ee06ac2aea4",
       "post": {
@@ -1230,6 +1220,36 @@
         "text": "@richiemcilroy Let's go",
         "at": "2026-12-11T19:50:47Z",
         "url": "https://x.com/thsottiaux/status/2131476812819837302",
+        "parents": []
+      }
+    },
+    "2131491465356619941": {
+      "fingerprint": "f5c98d494abf1dd7c8ba2298",
+      "post": {
+        "id": "2131491465356619941",
+        "text": "@trq212 Le GPT 6.3",
+        "at": "2026-12-11T20:49:01Z",
+        "url": "https://x.com/thsottiaux/status/2131491465356619941",
+        "parents": []
+      }
+    },
+    "2131491903376175315": {
+      "fingerprint": "0ed760e8427c9e0d8450e125",
+      "post": {
+        "id": "2131491903376175315",
+        "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games. https://t.co/90Wx3wNxcP",
+        "at": "2026-12-11T20:50:45Z",
+        "url": "https://x.com/thsottiaux/status/2131491903376175315",
+        "parents": []
+      }
+    },
+    "2131492392696250471": {
+      "fingerprint": "7c281b788197f88fb4a7e62b",
+      "post": {
+        "id": "2131492392696250471",
+        "text": "@AcerFur The emperor has spoken",
+        "at": "2026-12-11T20:52:42Z",
+        "url": "https://x.com/thsottiaux/status/2131492392696250471",
         "parents": []
       }
     }
