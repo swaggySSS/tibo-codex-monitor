@@ -3,38 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2120410006273380750": {
-      "fingerprint": "2671fb850e9fc24d1d98611b",
-      "post": {
-        "id": "2120410006273380750",
-        "text": "It’s been a while without resets. Maybe I should come back out of the basement",
-        "at": "2026-11-11T06:55:15Z",
-        "url": "https://x.com/thsottiaux/status/2120410006273380750",
-        "parents": []
-      }
-    },
-    "2120410480204525936": {
-      "fingerprint": "75af6ec182d1dff63b8c730e",
-      "post": {
-        "id": "2120410480204525936",
-        "text": "Thursday is feeling codexy to me. Perhaps also a good time for a banked reset.",
-        "at": "2026-11-11T06:57:08Z",
-        "url": "https://x.com/thsottiaux/status/2120410480204525936",
-        "parents": [
-          "2120410006273380750"
-        ]
-      }
-    },
-    "2120411235716063700": {
-      "fingerprint": "f65b3d02e1fbb4d990b8bc2a",
-      "post": {
-        "id": "2120411235716063700",
-        "text": "@iso_morph Many such cases.",
-        "at": "2026-11-11T07:00:08Z",
-        "url": "https://x.com/thsottiaux/status/2120411235716063700",
-        "parents": []
-      }
-    },
     "2120621485442339277": {
       "fingerprint": "53b9c22496c6bee73a65f587",
       "post": {
@@ -1217,11 +1185,6 @@
     }
   },
   "accepted": {
-    "2120410006273380750:f1210c5e29fcfdedfbc0f5c4": {
-      "at": "2026-11-11T07:00:40Z",
-      "receipt": "fee0891d39da41c6adcc09ee8d140b6e",
-      "status": "accepted_not_delivery_verified"
-    },
     "2120410480204525936:1c43b009b11d1d1a4a945419": {
       "at": "2026-11-11T07:15:24Z",
       "receipt": "625d508b1f0e4d68bbce277a45c1c2d1",
