@@ -1272,6 +1272,28 @@
         "url": "https://x.com/thsottiaux/status/2131497046062571568",
         "parents": []
       }
+    },
+    "2131497679494726013": {
+      "fingerprint": "abd2a2e51cd7235e85a6996a",
+      "post": {
+        "id": "2131497679494726013",
+        "text": "@vu0tran Deja Vu",
+        "at": "2026-12-11T21:13:42Z",
+        "url": "https://x.com/thsottiaux/status/2131497679494726013",
+        "parents": []
+      }
+    },
+    "2131498097675243777": {
+      "fingerprint": "7482e32455cb631387b5a4b6",
+      "post": {
+        "id": "2131498097675243777",
+        "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+        "at": "2026-12-11T21:15:22Z",
+        "url": "https://x.com/thsottiaux/status/2131498097675243777",
+        "parents": [
+          "2131477888826548228"
+        ]
+      }
     }
   },
   "accepted": {
