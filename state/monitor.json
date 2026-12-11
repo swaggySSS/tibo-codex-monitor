@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2120304649807020238": {
-      "fingerprint": "3b5a6007dc1ac177c9bfee6b",
-      "post": {
-        "id": "2120304649807020238",
-        "text": "@embw_l0x We're assembling one of the best teams ever and I do talk to folks at Anthropic every once in a while. Couldn't be more excited for the months ahead.",
-        "at": "2026-11-10T23:56:36Z",
-        "url": "https://x.com/thsottiaux/status/2120304649807020238",
-        "parents": []
-      }
-    },
     "2120410006273380750": {
       "fingerprint": "2671fb850e9fc24d1d98611b",
       "post": {
@@ -1277,6 +1267,6 @@
   "health": {
     "failures": 0,
     "alerted": false,
-    "last_success_day": "2026-12-10"
+    "last_success_day": "2026-12-11"
   }
 }
