@@ -1416,6 +1416,16 @@
         "url": "https://x.com/thsottiaux/status/2131669589620891663",
         "parents": []
       }
+    },
+    "2131814510151516209": {
+      "fingerprint": "d0a0f0265dbcb3e9d14486d5",
+      "post": {
+        "id": "2131814510151516209",
+        "text": "We have legit never seen adoption of a model grow this fast and where traffic normally peaks it just keeps growing. \n\nSpeeds of GPT-6.3 Astra are slightly degraded on both default and fast speed on the plans, and we are shuffling a lot of compute quickly to fix. No issues on the API.",
+        "at": "2026-12-12T18:12:41Z",
+        "url": "https://x.com/thsottiaux/status/2131814510151516209",
+        "parents": []
+      }
     }
   },
   "accepted": {
