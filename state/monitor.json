@@ -1578,6 +1578,26 @@
         "url": "https://x.com/thsottiaux/status/2131855528116842838",
         "parents": []
       }
+    },
+    "2131857045674680493": {
+      "fingerprint": "08e59aaab0fa23119072b16a",
+      "post": {
+        "id": "2131857045674680493",
+        "text": "Share some non-visual novel results you've achieved with GPT-6.3 Astra. Physics, math, optimization, hard engineering problems, ...",
+        "at": "2026-12-12T21:01:42Z",
+        "url": "https://x.com/thsottiaux/status/2131857045674680493",
+        "parents": []
+      }
+    },
+    "2131858253449744552": {
+      "fingerprint": "6dad086d06fe871566dcdaee",
+      "post": {
+        "id": "2131858253449744552",
+        "text": "@cbot_build 1h?",
+        "at": "2026-12-12T21:06:30Z",
+        "url": "https://x.com/thsottiaux/status/2131858253449744552",
+        "parents": []
+      }
     }
   },
   "accepted": {
