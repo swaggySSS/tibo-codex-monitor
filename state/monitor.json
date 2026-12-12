@@ -1386,6 +1386,26 @@
           "2131605833700266350"
         ]
       }
+    },
+    "2131633993280053410": {
+      "fingerprint": "8d4c797f8693f01e9d73837c",
+      "post": {
+        "id": "2131633993280053410",
+        "text": "@SimonHoiberg Gentlemen, run your benchmarks.",
+        "at": "2026-12-12T06:15:22Z",
+        "url": "https://x.com/thsottiaux/status/2131633993280053410",
+        "parents": []
+      }
+    },
+    "2131634402371518654": {
+      "fingerprint": "c5500e3950b9fa625c83a7ac",
+      "post": {
+        "id": "2131634402371518654",
+        "text": "GPT-6.3 Astra answers well to time-based constraints. \n\nTry telling it \"Quick, I need this in 2 mins\" or \"You can take 20 mins on this, no problem it's not urgent and I prefer it to be very polished\".",
+        "at": "2026-12-12T06:17:00Z",
+        "url": "https://x.com/thsottiaux/status/2131634402371518654",
+        "parents": []
+      }
     }
   },
   "accepted": {
