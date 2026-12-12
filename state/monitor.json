@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2120999993079451919": {
-      "fingerprint": "c2c5fd975b114ee06ac2aea4",
-      "post": {
-        "id": "2120999993079451919",
-        "text": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon! https://t.co/Y7Mnp6Cuu1",
-        "at": "2026-11-12T21:59:39Z",
-        "url": "https://x.com/thsottiaux/status/2120999993079451919",
-        "parents": []
-      }
-    },
     "2121036562058400200": {
       "fingerprint": "080f6a9e0798a3774ae1e089",
       "post": {
@@ -1596,6 +1586,16 @@
         "text": "@cbot_build 1h?",
         "at": "2026-12-12T21:06:30Z",
         "url": "https://x.com/thsottiaux/status/2131858253449744552",
+        "parents": []
+      }
+    },
+    "2131869234397696476": {
+      "fingerprint": "d938c2eea5d8302c7276b919",
+      "post": {
+        "id": "2131869234397696476",
+        "text": "Speeds are back within target. Go wild. https://t.co/eP713RGAkg",
+        "at": "2026-12-12T21:50:08Z",
+        "url": "https://x.com/thsottiaux/status/2131869234397696476",
         "parents": []
       }
     }
