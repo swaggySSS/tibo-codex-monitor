@@ -1374,6 +1374,18 @@
         "url": "https://x.com/thsottiaux/status/2131605063332397160",
         "parents": []
       }
+    },
+    "2131631435949961222": {
+      "fingerprint": "12fe17ae09fe2eb4d4596778",
+      "post": {
+        "id": "2131631435949961222",
+        "text": "What's XQC",
+        "at": "2026-12-12T06:05:12Z",
+        "url": "https://x.com/thsottiaux/status/2131631435949961222",
+        "parents": [
+          "2131605833700266350"
+        ]
+      }
     }
   },
   "accepted": {
