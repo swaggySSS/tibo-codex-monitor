@@ -1506,6 +1506,28 @@
         "url": "https://x.com/thsottiaux/status/2131847730192650319",
         "parents": []
       }
+    },
+    "2131850404975788448": {
+      "fingerprint": "6e4ccd0e891e90b2f22387b3",
+      "post": {
+        "id": "2131850404975788448",
+        "text": "@zoedotai Talking about 5h limit on Plus 20 plan?",
+        "at": "2026-12-12T20:35:19Z",
+        "url": "https://x.com/thsottiaux/status/2131850404975788448",
+        "parents": [
+          "2131720184809562492"
+        ]
+      }
+    },
+    "2131850980224553013": {
+      "fingerprint": "ede9039c93264cc250aa2316",
+      "post": {
+        "id": "2131850980224553013",
+        "text": "@markvalorian It can run for weeks",
+        "at": "2026-12-12T20:37:36Z",
+        "url": "https://x.com/thsottiaux/status/2131850980224553013",
+        "parents": []
+      }
     }
   },
   "accepted": {
