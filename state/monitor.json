@@ -1396,28 +1396,14 @@
       "at": "2026-12-11T21:15:23Z",
       "receipt": "36835ed7290e4ad68e66a17548dd5f0b",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2131602423676641488:0b4bb8dc185216ede396417f": {
-      "type": "post",
-      "at": "2026-12-12T04:09:55Z",
-      "post": {
-        "id": "2131602423676641488",
-        "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq https://t.co/ShlqcmZSAj",
-        "at": "2026-12-12T04:09:55Z",
-        "url": "https://x.com/thsottiaux/status/2131602423676641488",
-        "parents": []
-      },
-      "signal": {
-        "stages": [
-          "teaser"
-        ],
-        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
-        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
-      }
+      "at": "2026-12-12T04:15:29Z",
+      "receipt": "abcc1def1a2d4a0f8c1525a651bc37da",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
