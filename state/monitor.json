@@ -1610,6 +1610,48 @@
           "2132121329201782910"
         ]
       }
+    },
+    "2132228353155649680": {
+      "fingerprint": "6159a386e2e5e91b0e41ba4d",
+      "post": {
+        "id": "2132228353155649680",
+        "text": "@aryanshipsstuff yw",
+        "at": "2026-12-13T21:37:08Z",
+        "url": "https://x.com/thsottiaux/status/2132228353155649680",
+        "parents": []
+      }
+    },
+    "2132228425872199909": {
+      "fingerprint": "40df5f07c773b086e7c46514",
+      "post": {
+        "id": "2132228425872199909",
+        "text": "@vulnix0x4 Enjoy",
+        "at": "2026-12-13T21:37:26Z",
+        "url": "https://x.com/thsottiaux/status/2132228425872199909",
+        "parents": []
+      }
+    },
+    "2132228712339001574": {
+      "fingerprint": "2c5ca349339cf5764974d926",
+      "post": {
+        "id": "2132228712339001574",
+        "text": "@aibuilderclub_ Not the case, you're just making stuff up! It's 3X across all usage of GPT-6.3 Astra.",
+        "at": "2026-12-13T21:38:34Z",
+        "url": "https://x.com/thsottiaux/status/2132228712339001574",
+        "parents": [
+          "2132051208324124819"
+        ]
+      }
+    },
+    "2132228983186162023": {
+      "fingerprint": "438e1a99b708fba61627730b",
+      "post": {
+        "id": "2132228983186162023",
+        "text": "@mark_k Actually it's a 1-parameter model running on a single raspberry pi for everyone.",
+        "at": "2026-12-13T21:39:39Z",
+        "url": "https://x.com/thsottiaux/status/2132228983186162023",
+        "parents": []
+      }
     }
   },
   "accepted": {
