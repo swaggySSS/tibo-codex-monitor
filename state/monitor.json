@@ -1598,6 +1598,18 @@
         "url": "https://x.com/thsottiaux/status/2131982894872789205",
         "parents": []
       }
+    },
+    "2132177882277662828": {
+      "fingerprint": "602e4b18b6baca214a039045",
+      "post": {
+        "id": "2132177882277662828",
+        "text": "@StefanoGPT Hey Stefano. The 3X applies to the weekly limit, while the 5h limit remains unchanged on Plus. On Pro plans, there is no 5h limit.",
+        "at": "2026-12-13T18:16:35Z",
+        "url": "https://x.com/thsottiaux/status/2132177882277662828",
+        "parents": [
+          "2132121329201782910"
+        ]
+      }
     }
   },
   "accepted": {
