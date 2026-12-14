@@ -1712,6 +1712,16 @@
         "url": "https://x.com/thsottiaux/status/2132299722757165320",
         "parents": []
       }
+    },
+    "2132327938427425201": {
+      "fingerprint": "7b32cd5614f9f0510702dbb6",
+      "post": {
+        "id": "2132327938427425201",
+        "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
+        "at": "2026-12-14T04:12:51Z",
+        "url": "https://x.com/thsottiaux/status/2132327938427425201",
+        "parents": []
+      }
     }
   },
   "accepted": {
