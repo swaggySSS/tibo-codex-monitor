@@ -1722,6 +1722,18 @@
         "url": "https://x.com/thsottiaux/status/2132327938427425201",
         "parents": []
       }
+    },
+    "2132328102026199477": {
+      "fingerprint": "7a6aa848d3a4feee845b62a9",
+      "post": {
+        "id": "2132328102026199477",
+        "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+        "at": "2026-12-14T04:13:30Z",
+        "url": "https://x.com/thsottiaux/status/2132328102026199477",
+        "parents": [
+          "2132327938427425201"
+        ]
+      }
     }
   },
   "accepted": {
