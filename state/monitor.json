@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2123864112694509995": {
-      "fingerprint": "0e7bd6d4702ab0767d503ea1",
-      "post": {
-        "id": "2123864112694509995",
-        "text": "First tweet from Akshay. Be nice to this one, he’s special. https://t.co/GNLkstqT9K",
-        "at": "2026-11-20T19:40:38Z",
-        "url": "https://x.com/thsottiaux/status/2123864112694509995",
-        "parents": []
-      }
-    },
     "2123867163345961285": {
       "fingerprint": "0edc305182bcb3eb49ac6080",
       "post": {
