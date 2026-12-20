@@ -1872,6 +1872,38 @@
         "url": "https://x.com/thsottiaux/status/2134413765903069224",
         "parents": []
       }
+    },
+    "2134450547923259663": {
+      "fingerprint": "10650145a5841abf24896468",
+      "post": {
+        "id": "2134450547923259663",
+        "text": "@Dimillian What do you mean 6.3 Astra is cooked.",
+        "at": "2026-12-20T00:47:21Z",
+        "url": "https://x.com/thsottiaux/status/2134450547923259663",
+        "parents": []
+      }
+    },
+    "2134450744753549321": {
+      "fingerprint": "5933654e80f6af3f71d63446",
+      "post": {
+        "id": "2134450744753549321",
+        "text": "Alex, we have other users",
+        "at": "2026-12-20T00:48:08Z",
+        "url": "https://x.com/thsottiaux/status/2134450744753549321",
+        "parents": [
+          "2134418287081693432"
+        ]
+      }
+    },
+    "2134451829195063562": {
+      "fingerprint": "9ff2861850c48b920241c7da",
+      "post": {
+        "id": "2134451829195063562",
+        "text": "@_philschmid Interesting",
+        "at": "2026-12-20T00:52:26Z",
+        "url": "https://x.com/thsottiaux/status/2134451829195063562",
+        "parents": []
+      }
     }
   },
   "accepted": {
