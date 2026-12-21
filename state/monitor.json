@@ -1784,6 +1784,16 @@
         "url": "https://x.com/thsottiaux/status/2134458442261926340",
         "parents": []
       }
+    },
+    "2134916389551132815": {
+      "fingerprint": "beb9f6e7eeecbceee82c3ea1",
+      "post": {
+        "id": "2134916389551132815",
+        "text": "I’ve never seen demand grow as fast as it has for GPT-6.3 Astra. The infra teams are pulling off miracles to keep everything stable.\n\nI’ll share some graphs and stats later, but in a single week we added roughly as much TPM as all of ChatGPT was handling last July..",
+        "at": "2026-12-21T07:38:26Z",
+        "url": "https://x.com/thsottiaux/status/2134916389551132815",
+        "parents": []
+      }
     }
   },
   "accepted": {
