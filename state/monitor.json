@@ -2014,6 +2014,16 @@
         "url": "https://x.com/thsottiaux/status/2135885764068323510",
         "parents": []
       }
+    },
+    "2135894450614550969": {
+      "fingerprint": "a0e52d34e78631a2b0de13ba",
+      "post": {
+        "id": "2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
+        "at": "2026-12-24T00:24:54Z",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -2063,7 +2073,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2135894450614550969:c07085492cbfe70343a9df9f": {
+      "type": "post",
+      "at": "2026-12-24T00:24:54Z",
+      "post": {
+        "id": "2135894450614550969",
+        "text": "Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY",
+        "at": "2026-12-24T00:24:54Z",
+        "url": "https://x.com/thsottiaux/status/2135894450614550969",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "teaser"
+        ],
+        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
+        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
