@@ -2009,30 +2009,14 @@
       "at": "2026-12-24T00:30:35Z",
       "receipt": "b024189d8b6c4fe886785fac6ad59108",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2136547424890200433:7e458fb1c5b6945a6b104a55": {
-      "type": "post",
-      "at": "2026-12-25T19:39:35Z",
-      "post": {
-        "id": "2136547424890200433",
-        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
-        "at": "2026-12-25T19:39:35Z",
-        "url": "https://x.com/thsottiaux/status/2136547424890200433",
-        "parents": [
-          "2136546208084885541"
-        ]
-      },
-      "signal": {
-        "stages": [
-          "timing"
-        ],
-        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
-        "timing": "原文 1pm PST → 2026-12-26 05:00:00 北京时间（UTC+8）；按原文 PST（UTC-08:00）；today 按发帖时原文时区的日期解释"
-      }
+      "at": "2026-12-25T19:45:26Z",
+      "receipt": "49742f6a2eb245c48523cae49083b878",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
