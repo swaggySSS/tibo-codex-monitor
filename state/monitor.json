@@ -1930,6 +1930,38 @@
         "url": "https://x.com/thsottiaux/status/2136217819234935272",
         "parents": []
       }
+    },
+    "2136546208084885541": {
+      "fingerprint": "c23546a58b36d4568ef7ce39",
+      "post": {
+        "id": "2136546208084885541",
+        "text": "Merry Christmas",
+        "at": "2026-12-25T19:34:45Z",
+        "url": "https://x.com/thsottiaux/status/2136546208084885541",
+        "parents": []
+      }
+    },
+    "2136546872844271733": {
+      "fingerprint": "d2cf24064804136a24d1ab1c",
+      "post": {
+        "id": "2136546872844271733",
+        "text": "What would you like under your Christmas tree this year?",
+        "at": "2026-12-25T19:37:24Z",
+        "url": "https://x.com/thsottiaux/status/2136546872844271733",
+        "parents": []
+      }
+    },
+    "2136547424890200433": {
+      "fingerprint": "29a4e613c50fd74d280d8ec8",
+      "post": {
+        "id": "2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "at": "2026-12-25T19:39:35Z",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "parents": [
+          "2136546208084885541"
+        ]
+      }
     }
   },
   "accepted": {
@@ -1979,7 +2011,28 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2136547424890200433:7e458fb1c5b6945a6b104a55": {
+      "type": "post",
+      "at": "2026-12-25T19:39:35Z",
+      "post": {
+        "id": "2136547424890200433",
+        "text": "Reset lands before 1pm PST today. Hope you have a fabulous day.",
+        "at": "2026-12-25T19:39:35Z",
+        "url": "https://x.com/thsottiaux/status/2136547424890200433",
+        "parents": [
+          "2136546208084885541"
+        ]
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 1pm PST → 2026-12-26 05:00:00 北京时间（UTC+8）；按原文 PST（UTC-08:00）；today 按发帖时原文时区的日期解释"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
