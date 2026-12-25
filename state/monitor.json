@@ -2014,28 +2014,14 @@
       "at": "2026-12-25T19:45:26Z",
       "receipt": "49742f6a2eb245c48523cae49083b878",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2136595292728484104:a8953a6870fc6268bff994f9": {
-      "type": "post",
-      "at": "2026-12-25T22:49:48Z",
-      "post": {
-        "id": "2136595292728484104",
-        "text": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays. https://t.co/eERjrvivMD",
-        "at": "2026-12-25T22:49:48Z",
-        "url": "https://x.com/thsottiaux/status/2136595292728484104",
-        "parents": []
-      },
-      "signal": {
-        "stages": [
-          "timing"
-        ],
-        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
-        "timing": "原文 4pm PST → 2026-12-27 08:00:00 北京时间（UTC+8）；按原文 PST（UTC-08:00）；tomorrow 按发帖时原文时区的日期解释"
-      }
+      "at": "2026-12-25T23:00:46Z",
+      "receipt": "c590b5ae44cd4ef68fb5a06faa544c2b",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
