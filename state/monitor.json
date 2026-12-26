@@ -1982,6 +1982,28 @@
         "url": "https://x.com/thsottiaux/status/2136700672422650068",
         "parents": []
       }
+    },
+    "2136713824992731588": {
+      "fingerprint": "5622749f26c1c248967e8ce6",
+      "post": {
+        "id": "2136713824992731588",
+        "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+        "at": "2026-12-26T06:40:48Z",
+        "url": "https://x.com/thsottiaux/status/2136713824992731588",
+        "parents": [
+          "2136608236107419854"
+        ]
+      }
+    },
+    "2136714611739308541": {
+      "fingerprint": "03078271ddb410f0d04f4729",
+      "post": {
+        "id": "2136714611739308541",
+        "text": "@zhoushuijie @kimmonismus Watch me",
+        "at": "2026-12-26T06:43:56Z",
+        "url": "https://x.com/thsottiaux/status/2136714611739308541",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -2036,7 +2058,28 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2136713824992731588:c63f155a7b58455a53e1b4dc": {
+      "type": "post",
+      "at": "2026-12-26T06:40:48Z",
+      "post": {
+        "id": "2136713824992731588",
+        "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
+        "at": "2026-12-26T06:40:48Z",
+        "url": "https://x.com/thsottiaux/status/2136713824992731588",
+        "parents": [
+          "2136608236107419854"
+        ]
+      },
+      "signal": {
+        "stages": [
+          "teaser"
+        ],
+        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
+        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
