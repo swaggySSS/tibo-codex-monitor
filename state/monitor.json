@@ -2056,30 +2056,14 @@
       "at": "2026-12-25T23:00:46Z",
       "receipt": "c590b5ae44cd4ef68fb5a06faa544c2b",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2136713824992731588:c63f155a7b58455a53e1b4dc": {
-      "type": "post",
-      "at": "2026-12-26T06:40:48Z",
-      "post": {
-        "id": "2136713824992731588",
-        "text": "How about I reset every single day for a few days. Also, merry Christmas Chubby.",
-        "at": "2026-12-26T06:40:48Z",
-        "url": "https://x.com/thsottiaux/status/2136713824992731588",
-        "parents": [
-          "2136608236107419854"
-        ]
-      },
-      "signal": {
-        "stages": [
-          "teaser"
-        ],
-        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
-        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
-      }
+      "at": "2026-12-26T06:45:29Z",
+      "receipt": "d4e88611cbe34b9da17c834c43725158",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
