@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2125784147889393806": {
-      "fingerprint": "f78edbcf8ca75bcb9888b017",
-      "post": {
-        "id": "2125784147889393806",
-        "text": "We made a billing mistake at launch of GPT-6.2 that incorrectly discounted GPT-6.2 Astra and Sol usage for most users. \n\nWe’ve fixed this now, so the same work will use more of your plan’s usage allowance. Comparing to last week, you will reach your limits 40% faster on GPT-6.2 Astra and 25% faster on Sol. You should still see these go further in usage compared to 6 Astra and 6.1 Sol. Other models weren’t affected, and we won’t charge you for the difference on past usage.\n\nAs a small token to apologize for the mistake, we’ll be adding one banked reset for everyone on Go, Plus, Pro, and Business.",
-        "at": "2026-11-26T02:50:10Z",
-        "url": "https://x.com/thsottiaux/status/2125784147889393806",
-        "parents": []
-      }
-    },
     "2125853628250599730": {
       "fingerprint": "bdc8bb3b935b582efb295a17",
       "post": {
@@ -1975,11 +1965,6 @@
     }
   },
   "accepted": {
-    "2125784147889393806:a9299f7bcd3f69c595a0f5aa": {
-      "at": "2026-11-26T03:00:41Z",
-      "receipt": "dc153841333a477bb796897a5659d318",
-      "status": "accepted_not_delivery_verified"
-    },
     "2125853628250599730:b85fb9ba42ebf87b46980e0f": {
       "at": "2026-11-26T07:30:38Z",
       "receipt": "0cdcaa649da443fdabaa557ed519a402",
