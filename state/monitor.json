@@ -1997,11 +1997,6 @@
     }
   },
   "accepted": {
-    "2125853628250599730:b85fb9ba42ebf87b46980e0f": {
-      "at": "2026-11-26T07:30:38Z",
-      "receipt": "0cdcaa649da443fdabaa557ed519a402",
-      "status": "accepted_not_delivery_verified"
-    },
     "2127647342405054646:312a51117b921d7d615e319a": {
       "at": "2026-12-01T06:30:33Z",
       "receipt": "0a252a326087439888ddfc2950e51a6e",
