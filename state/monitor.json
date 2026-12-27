@@ -2102,6 +2102,26 @@
           "2136750938253930989"
         ]
       }
+    },
+    "2137031908076986797": {
+      "fingerprint": "180b34ed5be6a0c84f440547",
+      "post": {
+        "id": "2137031908076986797",
+        "text": "@beffjezos We might have gotten carried away",
+        "at": "2026-12-27T03:44:45Z",
+        "url": "https://x.com/thsottiaux/status/2137031908076986797",
+        "parents": []
+      }
+    },
+    "2137032230476333092": {
+      "fingerprint": "8faafc0e1b83f1581d77c199",
+      "post": {
+        "id": "2137032230476333092",
+        "text": "The holidays is putting our GPU fleet to the test. Didn't expect you all to have so much to do",
+        "at": "2026-12-27T03:46:02Z",
+        "url": "https://x.com/thsottiaux/status/2137032230476333092",
+        "parents": []
+      }
     }
   },
   "accepted": {
