@@ -2034,6 +2034,74 @@
         "url": "https://x.com/thsottiaux/status/2136951193494839677",
         "parents": []
       }
+    },
+    "2136995593327456383": {
+      "fingerprint": "170e38fb12e6a5a860daaa9a",
+      "post": {
+        "id": "2136995593327456383",
+        "text": "Was stuck, got through",
+        "at": "2026-12-27T01:20:27Z",
+        "url": "https://x.com/thsottiaux/status/2136995593327456383",
+        "parents": [
+          "2136966799401132441"
+        ]
+      }
+    },
+    "2136995607223169235": {
+      "fingerprint": "170e38fb12e6a5a860daaa9a",
+      "post": {
+        "id": "2136995607223169235",
+        "text": "Was stuck, got through",
+        "at": "2026-12-27T01:20:30Z",
+        "url": "https://x.com/thsottiaux/status/2136995607223169235",
+        "parents": [
+          "2136975799735697528"
+        ]
+      }
+    },
+    "2136995622184190262": {
+      "fingerprint": "e2fd612b751efa655ebf8c4c",
+      "post": {
+        "id": "2136995622184190262",
+        "text": "@SuperformerIbby @dawidziemba4 Was stuck, got through",
+        "at": "2026-12-27T01:20:34Z",
+        "url": "https://x.com/thsottiaux/status/2136995622184190262",
+        "parents": []
+      }
+    },
+    "2136995636528726368": {
+      "fingerprint": "170e38fb12e6a5a860daaa9a",
+      "post": {
+        "id": "2136995636528726368",
+        "text": "Was stuck, got through",
+        "at": "2026-12-27T01:20:37Z",
+        "url": "https://x.com/thsottiaux/status/2136995636528726368",
+        "parents": [
+          "2136956708610036101"
+        ]
+      }
+    },
+    "2136995950824673692": {
+      "fingerprint": "ae71dafbefab870516cdbe80",
+      "post": {
+        "id": "2136995950824673692",
+        "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+        "at": "2026-12-27T01:21:52Z",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "parents": []
+      }
+    },
+    "2136996318010884315": {
+      "fingerprint": "b4079cc3123b789b1f4989a1",
+      "post": {
+        "id": "2136996318010884315",
+        "text": "Better be on top of your token game with a name like that",
+        "at": "2026-12-27T01:23:20Z",
+        "url": "https://x.com/thsottiaux/status/2136996318010884315",
+        "parents": [
+          "2136750938253930989"
+        ]
+      }
     }
   },
   "accepted": {
@@ -2088,7 +2156,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2136995950824673692:76bfeba2da75dab574419b23": {
+      "type": "post",
+      "at": "2026-12-27T01:21:52Z",
+      "post": {
+        "id": "2136995950824673692",
+        "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
+        "at": "2026-12-27T01:21:52Z",
+        "url": "https://x.com/thsottiaux/status/2136995950824673692",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 4pm PST → 北京时间（UTC+8）：无法唯一确定（原文未明确日期，未擅自推断为今天或明天）；按原文 PST（UTC-08:00）"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
