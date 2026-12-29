@@ -2142,6 +2142,38 @@
         "url": "https://x.com/thsottiaux/status/2137685978311720999",
         "parents": []
       }
+    },
+    "2137714741552595054": {
+      "fingerprint": "a801866f347c29285c839ad4",
+      "post": {
+        "id": "2137714741552595054",
+        "text": "We will reset again tomorrow",
+        "at": "2026-12-29T00:58:05Z",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "parents": [
+          "2137687779848888470"
+        ]
+      }
+    },
+    "2137716780995125550": {
+      "fingerprint": "0b7e81f391e8aeb912fc1803",
+      "post": {
+        "id": "2137716780995125550",
+        "text": "@neerajjj6785 I offer you a choice. You take the blue pill, you forget everything about tokens and go back to your blissfully adorable life. You take the red pill, I show you how deep the token rabbit hole goes. And teach you a thing or two about task efficiency while we're at it.",
+        "at": "2026-12-29T01:06:12Z",
+        "url": "https://x.com/thsottiaux/status/2137716780995125550",
+        "parents": []
+      }
+    },
+    "2137718503365054966": {
+      "fingerprint": "ebcd38e91b006c610ab46ee4",
+      "post": {
+        "id": "2137718503365054966",
+        "text": "Still here?\n\nGood.\n\nYou think those are tokens you're counting?\n\nお誕生日おめでとう\n\nHappy birthday.\n\n27 bytes.\n14 tokens in GPT-3.\n9 tokens in GPT-4.\n\nSame message. Same bytes. Almost half the tokens.\n\nThe text hasn't changed. Only the machine reading it has.\n\nYou see, there is no universal token.\n\nAnd yet, entire industries are comparing the price of a million of them.\n\nBut we're barely scratching the surface.\n\nWhat if I told you that even if every model used the exact same tokenizer, you'd still be asking the wrong question?\n\nOne model takes 1,000 tokens to solve a problem. Another takes 10,000. A third takes 500, gets it wrong, and sends you back to the beginning.\n\nNow throw in reasoning, tool calls, retries, and the occasional infinite loop of an autonomous agent.\n\nSuddenly, that cheap million tokens doesn't look so cheap anymore.\n\nYou've been asking how much a token costs. You should be asking how much it costs to successfully complete a task. \n\nNow tell me… what exactly have you been optimizing for?",
+        "at": "2026-12-29T01:13:02Z",
+        "url": "https://x.com/thsottiaux/status/2137718503365054966",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -2206,7 +2238,28 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2137714741552595054:9f7ff02dbeee365c30539a89": {
+      "type": "post",
+      "at": "2026-12-29T00:58:05Z",
+      "post": {
+        "id": "2137714741552595054",
+        "text": "We will reset again tomorrow",
+        "at": "2026-12-29T00:58:05Z",
+        "url": "https://x.com/thsottiaux/status/2137714741552595054",
+        "parents": [
+          "2137687779848888470"
+        ]
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 原文中的相对日期 → 北京时间（UTC+8）：无法唯一确定（未提供可唯一换算的时区和具体时刻）"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
