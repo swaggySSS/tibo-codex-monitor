@@ -2236,30 +2236,14 @@
       "at": "2026-12-28T23:15:27Z",
       "receipt": "059f7dae06fe413ca42be7cc4b5c534d",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2137714741552595054:9f7ff02dbeee365c30539a89": {
-      "type": "post",
-      "at": "2026-12-29T00:58:05Z",
-      "post": {
-        "id": "2137714741552595054",
-        "text": "We will reset again tomorrow",
-        "at": "2026-12-29T00:58:05Z",
-        "url": "https://x.com/thsottiaux/status/2137714741552595054",
-        "parents": [
-          "2137687779848888470"
-        ]
-      },
-      "signal": {
-        "stages": [
-          "timing"
-        ],
-        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
-        "timing": "原文 原文中的相对日期 → 北京时间（UTC+8）：无法唯一确定（未提供可唯一换算的时区和具体时刻）"
-      }
+      "at": "2026-12-29T01:15:26Z",
+      "receipt": "6eeffcad56e945258bb1a1574ec2ed51",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
