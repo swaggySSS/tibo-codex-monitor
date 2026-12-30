@@ -2254,6 +2254,38 @@
         "url": "https://x.com/thsottiaux/status/2138187410047631381",
         "parents": []
       }
+    },
+    "2138391202001297668": {
+      "fingerprint": "2198f7c0e26070b1487901ad",
+      "post": {
+        "id": "2138391202001297668",
+        "text": "Really stunning. Sad you can't ride the bikes.",
+        "at": "2026-12-30T21:46:06Z",
+        "url": "https://x.com/thsottiaux/status/2138391202001297668",
+        "parents": [
+          "2138268210810290681"
+        ]
+      }
+    },
+    "2138391633905508386": {
+      "fingerprint": "2542a8d412c765c5c8567d29",
+      "post": {
+        "id": "2138391633905508386",
+        "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+        "at": "2026-12-30T21:47:49Z",
+        "url": "https://x.com/thsottiaux/status/2138391633905508386",
+        "parents": []
+      }
+    },
+    "2138392508099121291": {
+      "fingerprint": "4cccd6176d6e34367f3cd526",
+      "post": {
+        "id": "2138392508099121291",
+        "text": "@jxnlco Do you need to @ tag?",
+        "at": "2026-12-30T21:51:17Z",
+        "url": "https://x.com/thsottiaux/status/2138392508099121291",
+        "parents": []
+      }
     }
   },
   "accepted": {
