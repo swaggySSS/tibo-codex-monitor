@@ -2318,6 +2318,18 @@
         "url": "https://x.com/thsottiaux/status/2138401327361507837",
         "parents": []
       }
+    },
+    "2138418160546218012": {
+      "fingerprint": "e886f2bd39f5305969cdbb2d",
+      "post": {
+        "id": "2138418160546218012",
+        "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+        "at": "2026-12-30T23:33:14Z",
+        "url": "https://x.com/thsottiaux/status/2138418160546218012",
+        "parents": [
+          "2138403442729300359"
+        ]
+      }
     }
   },
   "accepted": {
