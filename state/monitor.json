@@ -2296,6 +2296,28 @@
         "url": "https://x.com/thsottiaux/status/2138396989427707926",
         "parents": []
       }
+    },
+    "2138400778054504849": {
+      "fingerprint": "cea07faf0f548fc6a5d7356e",
+      "post": {
+        "id": "2138400778054504849",
+        "text": "Thank you codex",
+        "at": "2026-12-30T22:24:09Z",
+        "url": "https://x.com/thsottiaux/status/2138400778054504849",
+        "parents": [
+          "2138230279018045579"
+        ]
+      }
+    },
+    "2138401327361507837": {
+      "fingerprint": "dd6abdc9bc6cc4882b65797f",
+      "post": {
+        "id": "2138401327361507837",
+        "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+        "at": "2026-12-30T22:26:20Z",
+        "url": "https://x.com/thsottiaux/status/2138401327361507837",
+        "parents": []
+      }
     }
   },
   "accepted": {
