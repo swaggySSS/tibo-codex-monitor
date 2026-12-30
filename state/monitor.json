@@ -2244,6 +2244,16 @@
         "url": "https://x.com/thsottiaux/status/2138184585750180332",
         "parents": []
       }
+    },
+    "2138187410047631381": {
+      "fingerprint": "a276a38e2edcc525641fea67",
+      "post": {
+        "id": "2138187410047631381",
+        "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+        "at": "2026-12-30T08:16:18Z",
+        "url": "https://x.com/thsottiaux/status/2138187410047631381",
+        "parents": []
+      }
     }
   },
   "accepted": {
