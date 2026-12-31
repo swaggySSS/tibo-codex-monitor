@@ -2356,6 +2356,16 @@
         "url": "https://x.com/thsottiaux/status/2138705787627417750",
         "parents": []
       }
+    },
+    "2138708920264990785": {
+      "fingerprint": "793484588f5ad8a6251a5a4a",
+      "post": {
+        "id": "2138708920264990785",
+        "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+        "at": "2026-12-31T18:48:36Z",
+        "url": "https://x.com/thsottiaux/status/2138708920264990785",
+        "parents": []
+      }
     }
   },
   "accepted": {
