@@ -2332,6 +2332,30 @@
         "url": "https://x.com/thsottiaux/status/2138490146693820855",
         "parents": []
       }
+    },
+    "2138509638547222619": {
+      "fingerprint": "eb70172b43fc61bc9652e6c0",
+      "post": {
+        "id": "2138509638547222619",
+        "text": "Tomorrow = Reset",
+        "at": "2026-12-31T05:36:44Z",
+        "url": "https://x.com/thsottiaux/status/2138509638547222619",
+        "parents": [
+          "2138489810193146206"
+        ]
+      }
+    },
+    "2138509895813218755": {
+      "fingerprint": "8ac309e183275ef98a74c249",
+      "post": {
+        "id": "2138509895813218755",
+        "text": "Also, used to love watching your stream. Thanks for all the great hours of fun.",
+        "at": "2026-12-31T05:37:45Z",
+        "url": "https://x.com/thsottiaux/status/2138509895813218755",
+        "parents": [
+          "2138509638547222619"
+        ]
+      }
     }
   },
   "accepted": {
@@ -2406,7 +2430,28 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2138509638547222619:19689ee35fb568da13720330": {
+      "type": "post",
+      "at": "2026-12-31T05:36:44Z",
+      "post": {
+        "id": "2138509638547222619",
+        "text": "Tomorrow = Reset",
+        "at": "2026-12-31T05:36:44Z",
+        "url": "https://x.com/thsottiaux/status/2138509638547222619",
+        "parents": [
+          "2138489810193146206"
+        ]
+      },
+      "signal": {
+        "stages": [
+          "timing"
+        ],
+        "summary": "Tibo 提供了预计执行时间，时间过去并不自动代表已完成。",
+        "timing": "原文 原文中的相对日期 → 北京时间（UTC+8）：无法唯一确定（未提供可唯一换算的时区和具体时刻）"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
