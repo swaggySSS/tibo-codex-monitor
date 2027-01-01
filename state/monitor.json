@@ -2368,6 +2368,38 @@
         "url": "https://x.com/thsottiaux/status/2138919977566765506",
         "parents": []
       }
+    },
+    "2139094543618515440": {
+      "fingerprint": "5e9b8cebef5929ff83c8f318",
+      "post": {
+        "id": "2139094543618515440",
+        "text": "It’s 2027 and no new model has dropped yet. Wonder what the year ahead will look like. Full of opportunities.",
+        "at": "2027-01-01T20:20:56Z",
+        "url": "https://x.com/thsottiaux/status/2139094543618515440",
+        "parents": []
+      }
+    },
+    "2139094703127871618": {
+      "fingerprint": "0d1cbde2a26af58aa2e842e5",
+      "post": {
+        "id": "2139094703127871618",
+        "text": "@gabriel1 Tell me more. What are you hoping for more specifically?",
+        "at": "2027-01-01T20:21:34Z",
+        "url": "https://x.com/thsottiaux/status/2139094703127871618",
+        "parents": []
+      }
+    },
+    "2139094921131041121": {
+      "fingerprint": "5849b4e9ceec8404584103ec",
+      "post": {
+        "id": "2139094921131041121",
+        "text": "Sir, I’m in charge of resets",
+        "at": "2027-01-01T20:22:26Z",
+        "url": "https://x.com/thsottiaux/status/2139094921131041121",
+        "parents": [
+          "2139076969044332599"
+        ]
+      }
     }
   },
   "accepted": {
@@ -2442,7 +2474,28 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2139094921131041121:dc836e44f9a4b1a276ec7f1a": {
+      "type": "post",
+      "at": "2027-01-01T20:22:26Z",
+      "post": {
+        "id": "2139094921131041121",
+        "text": "Sir, I’m in charge of resets",
+        "at": "2027-01-01T20:22:26Z",
+        "url": "https://x.com/thsottiaux/status/2139094921131041121",
+        "parents": [
+          "2139076969044332599"
+        ]
+      },
+      "signal": {
+        "stages": [
+          "teaser"
+        ],
+        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
+        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
