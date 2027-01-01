@@ -2370,6 +2370,26 @@
           "2138766191267328168"
         ]
       }
+    },
+    "2138880492208574536": {
+      "fingerprint": "99df521b1860fda9ccede7ba",
+      "post": {
+        "id": "2138880492208574536",
+        "text": "@stephendayai Update on deletion, we've gone through the setup and have started batch deletion. This will take an estimate of 5 days to complete at current pace and we're looking at ways to speed it up.",
+        "at": "2027-01-01T06:10:22Z",
+        "url": "https://x.com/thsottiaux/status/2138880492208574536",
+        "parents": []
+      }
+    },
+    "2138880616880095266": {
+      "fingerprint": "3e64157791cda026da203d59",
+      "post": {
+        "id": "2138880616880095266",
+        "text": "@LH You're supposed to use 6.3",
+        "at": "2027-01-01T06:10:52Z",
+        "url": "https://x.com/thsottiaux/status/2138880616880095266",
+        "parents": []
+      }
     }
   },
   "accepted": {
