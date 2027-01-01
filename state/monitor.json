@@ -3,16 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2127989535388917983": {
-      "fingerprint": "323828c00bb2cc0704bcc04f",
-      "post": {
-        "id": "2127989535388917983",
-        "text": "@OfficialLoganK Would be funny",
-        "at": "2026-12-02T04:53:36Z",
-        "url": "https://x.com/thsottiaux/status/2127989535388917983",
-        "parents": []
-      }
-    },
     "2128040464645542323": {
       "fingerprint": "050a16eb50c9c27eb3623e09",
       "post": {
@@ -2355,6 +2345,30 @@
         "at": "2027-01-01T01:10:43Z",
         "url": "https://x.com/thsottiaux/status/2138805081932001443",
         "parents": []
+      }
+    },
+    "2138859167104557308": {
+      "fingerprint": "3c2101d3065742e10253e336",
+      "post": {
+        "id": "2138859167104557308",
+        "text": "It’s been a pretty expensive but fun week",
+        "at": "2027-01-01T04:45:38Z",
+        "url": "https://x.com/thsottiaux/status/2138859167104557308",
+        "parents": [
+          "2138752605933154658"
+        ]
+      }
+    },
+    "2138862147052646419": {
+      "fingerprint": "9c0617467bbf58f8924d9e78",
+      "post": {
+        "id": "2138862147052646419",
+        "text": "Keep the mystery alive",
+        "at": "2027-01-01T04:57:28Z",
+        "url": "https://x.com/thsottiaux/status/2138862147052646419",
+        "parents": [
+          "2138766191267328168"
+        ]
       }
     }
   },
