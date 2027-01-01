@@ -3,18 +3,6 @@
   "started_at": "2026-10-19T03:40:37Z",
   "initialized": true,
   "posts": {
-    "2128238343527989714": {
-      "fingerprint": "0a58868102e1101dac713fac",
-      "post": {
-        "id": "2128238343527989714",
-        "text": "At least we break things less",
-        "at": "2026-12-02T21:22:16Z",
-        "url": "https://x.com/thsottiaux/status/2128238343527989714",
-        "parents": [
-          "2128228334517514488"
-        ]
-      }
-    },
     "2128316342713385357": {
       "fingerprint": "1c320a49496c04d1f74c1c7f",
       "post": {
