@@ -2376,6 +2376,16 @@
         "url": "https://x.com/thsottiaux/status/2138759663550452084",
         "parents": []
       }
+    },
+    "2138805081932001443": {
+      "fingerprint": "56d931f1024fd7ffa81be7f2",
+      "post": {
+        "id": "2138805081932001443",
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+        "at": "2027-01-01T01:10:43Z",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "parents": []
+      }
     }
   },
   "accepted": {
@@ -2450,7 +2460,26 @@
       "status": "accepted_not_delivery_verified"
     }
   },
-  "outbox": {},
+  "outbox": {
+    "2138805081932001443:7bcc80e2751f2f4cb2e4bd7e": {
+      "type": "post",
+      "at": "2027-01-01T01:10:43Z",
+      "post": {
+        "id": "2138805081932001443",
+        "text": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style. https://t.co/U3VdjwTKr7",
+        "at": "2027-01-01T01:10:43Z",
+        "url": "https://x.com/thsottiaux/status/2138805081932001443",
+        "parents": []
+      },
+      "signal": {
+        "stages": [
+          "announcement"
+        ],
+        "summary": "Tibo 发布额度重置信号或预告，尚未确认执行。",
+        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
+      }
+    }
+  },
   "health": {
     "failures": 0,
     "alerted": false,
