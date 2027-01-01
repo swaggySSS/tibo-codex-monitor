@@ -2472,30 +2472,14 @@
       "at": "2027-01-01T01:15:23Z",
       "receipt": "cfb90988a2fb4ffba984aab6ff6db2b7",
       "status": "accepted_not_delivery_verified"
-    }
-  },
-  "outbox": {
+    },
     "2139094921131041121:dc836e44f9a4b1a276ec7f1a": {
-      "type": "post",
-      "at": "2027-01-01T20:22:26Z",
-      "post": {
-        "id": "2139094921131041121",
-        "text": "Sir, I’m in charge of resets",
-        "at": "2027-01-01T20:22:26Z",
-        "url": "https://x.com/thsottiaux/status/2139094921131041121",
-        "parents": [
-          "2139076969044332599"
-        ]
-      },
-      "signal": {
-        "stages": [
-          "teaser"
-        ],
-        "summary": "Tibo 提及额度重置，目前仅作为相关讨论或意向。",
-        "timing": "北京时间（UTC+8）：原文未提供可确定的执行时间。"
-      }
+      "at": "2027-01-01T20:30:30Z",
+      "receipt": "21123d3429a54f61b78bfe6553683129",
+      "status": "accepted_not_delivery_verified"
     }
   },
+  "outbox": {},
   "health": {
     "failures": 0,
     "alerted": false,
